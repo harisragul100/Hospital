@@ -1,0 +1,8 @@
+[
+  { "id": "p1", "role": "patient", "name": "Arun Kumar", "email": "patient@demo.com", "password": "patient123", "phone": "9876543210", "age": 28, "gender": "Male", "address": "12 Lake View Road, Chennai" },
+  { "id": "u-d1", "role": "doctor", "name": "Dr. Meera Nair", "email": "doctor@demo.com", "password": "doctor123", "doctorId": "d1" },
+  { "id": "u-d2", "role": "doctor", "name": "Dr. Rahul Verma", "email": "rahul@demo.com", "password": "doctor123", "doctorId": "d2" },
+  { "id": "a1", "role": "admin", "name": "Hospital Admin", "email": "admin@demo.com", "password": "admin123", "staffType": "all" },
+  { "id": "a2", "role": "admin", "name": "Finance Desk", "email": "finance@demo.com", "password": "finance123", "staffType": "finance" },
+  { "id": "a3", "role": "admin", "name": "Pharmacy Desk", "email": "pharmacy@demo.com", "password": "pharmacy123", "staffType": "pharmacy" }
+]

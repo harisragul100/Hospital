@@ -1,7 +1,10 @@
 node_modules
 dist
+.env.local
+*.log
+.DS_Store
+
 .env
 .env.*
 !.env.example
-*.log
-.DS_Store
+

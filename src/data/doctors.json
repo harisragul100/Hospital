@@ -1,0 +1,7 @@
+[
+  { "id": "d1", "name": "Dr. Meera Nair", "speciality": "Cardiology", "fee": 800, "experience": 12, "status": "Present", "availableToday": true },
+  { "id": "d2", "name": "Dr. Rahul Verma", "speciality": "General Medicine", "fee": 500, "experience": 8, "status": "Present", "availableToday": true },
+  { "id": "d3", "name": "Dr. Anita Das", "speciality": "Pediatrics", "fee": 600, "experience": 10, "status": "On Leave", "availableToday": false },
+  { "id": "d4", "name": "Dr. Suresh Iyer", "speciality": "Orthopedics", "fee": 700, "experience": 15, "status": "Present", "availableToday": false },
+  { "id": "d5", "name": "Dr. Priya Menon", "speciality": "Dermatology", "fee": 550, "experience": 6, "status": "Present", "availableToday": true }
+]

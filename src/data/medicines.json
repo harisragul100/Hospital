@@ -1,0 +1,7 @@
+[
+  { "id": "m1", "name": "Paracetamol 500mg", "category": "Analgesic", "stock": 420, "price": 2, "expiry": "2027-08-01" },
+  { "id": "m2", "name": "Cetirizine 10mg", "category": "Antihistamine", "stock": 180, "price": 3, "expiry": "2027-03-01" },
+  { "id": "m3", "name": "Amoxicillin 250mg", "category": "Antibiotic", "stock": 24, "price": 9, "expiry": "2027-01-01" },
+  { "id": "m4", "name": "ORS Sachet", "category": "Rehydration", "stock": 95, "price": 12, "expiry": "2028-02-01" },
+  { "id": "m5", "name": "Atorvastatin 10mg", "category": "Cardiac", "stock": 12, "price": 8, "expiry": "2027-06-01" }
+]

@@ -1,0 +1,9 @@
+[
+  { "id": "a1", "patientId": "p1", "patientName": "Arun Kumar", "doctorId": "d1", "doctorName": "Dr. Meera Nair", "date": "today", "time": "10:00 AM", "status": "Booked", "reason": "Chest discomfort" },
+  { "id": "a2", "patientId": "p2", "patientName": "Zaina Riddle", "doctorId": "d1", "doctorName": "Dr. Meera Nair", "date": "today", "time": "09:30 AM", "status": "Consulted", "reason": "Headache" },
+  { "id": "a3", "patientId": "p3", "patientName": "Jakub Tucker", "doctorId": "d1", "doctorName": "Dr. Meera Nair", "date": "today", "time": "11:00 AM", "status": "Booked", "reason": "Follow-up visit" },
+  { "id": "a4", "patientId": "p4", "patientName": "Brianna Sears", "doctorId": "d1", "doctorName": "Dr. Meera Nair", "date": "today", "time": "12:00 PM", "status": "Booked", "reason": "Flu symptoms" },
+  { "id": "a5", "patientId": "p5", "patientName": "Rory Todd", "doctorId": "d2", "doctorName": "Dr. Rahul Verma", "date": "today", "time": "10:30 AM", "status": "Booked", "reason": "Stomach ache" },
+  { "id": "a6", "patientId": "p1", "patientName": "Arun Kumar", "doctorId": "d2", "doctorName": "Dr. Rahul Verma", "date": "-7", "time": "10:00 AM", "status": "Consulted", "reason": "Fever and cold" },
+  { "id": "a7", "patientId": "p3", "patientName": "Jakub Tucker", "doctorId": "d1", "doctorName": "Dr. Meera Nair", "date": "-3", "time": "09:00 AM", "status": "Cancelled", "reason": "Routine check" }
+]

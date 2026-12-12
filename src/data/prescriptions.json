@@ -1,0 +1,19 @@
+[
+  {
+    "id": "rx1",
+    "appointmentId": "a6",
+    "patientId": "p1",
+    "patientName": "Arun Kumar",
+    "doctorId": "d2",
+    "doctorName": "Dr. Rahul Verma",
+    "date": "-7",
+    "diagnosis": "Viral fever",
+    "medicines": [
+      { "name": "Paracetamol 500mg", "dosage": "1 tablet", "frequency": "Three times a day", "duration": "5 days" },
+      { "name": "Cetirizine 10mg", "dosage": "1 tablet", "frequency": "Once at night", "duration": "5 days" },
+      { "name": "ORS Sachet", "dosage": "1 sachet in 1L water", "frequency": "Sip through the day", "duration": "3 days" }
+    ],
+    "notes": "Drink plenty of fluids and take rest. Return if fever lasts beyond 3 days.",
+    "patient": { "phone": "9876543210", "age": 28, "gender": "Male", "email": "patient@demo.com", "address": "12 Lake View Road, Chennai" }
+  }
+]

@@ -1,0 +1,6 @@
+[
+  { "id": "INV-1001", "patientName": "Arun Kumar", "doctorName": "Dr. Rahul Verma", "description": "Consultation", "amount": 500, "date": "-7", "status": "Paid" },
+  { "id": "INV-1002", "patientName": "Zaina Riddle", "doctorName": "Dr. Meera Nair", "description": "Consultation", "amount": 800, "date": "today", "status": "Pending" },
+  { "id": "INV-1003", "patientName": "Brianna Sears", "doctorName": "Dr. Priya Menon", "description": "Consultation + skin test", "amount": 1450, "date": "-2", "status": "Paid" },
+  { "id": "INV-1004", "patientName": "Rory Todd", "doctorName": "Dr. Suresh Iyer", "description": "X-ray and consultation", "amount": 2200, "date": "-1", "status": "Pending" }
+]
